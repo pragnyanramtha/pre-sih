@@ -1,0 +1,50 @@
+{
+  "name": "local-marketplace",
+  "version": "1.0.0",
+  "description": "A modern marketplace platform for buying and selling used goods locally",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lucide-react": "^0.263.1",
+    "react-hook-form": "7.55.0",
+    "sonner": "2.0.3",
+    "motion": "^10.16.2",
+    "recharts": "^2.8.0",
+    "react-slick": "^0.29.0",
+    "react-responsive-masonry": "^2.1.7",
+    "react-dnd": "^16.0.1",
+    "react-dnd-html5-backend": "^16.0.1",
+    "popper.js": "^1.16.1",
+    "re-resizable": "^6.9.9"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.15",
+    "@types/react-dom": "^18.2.7",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "@vitejs/plugin-react": "^4.0.3",
+    "eslint": "^8.45.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.3",
+    "typescript": "^5.0.2",
+    "vite": "^4.4.5",
+    "tailwindcss": "^4.0.0"
+  },
+  "keywords": [
+    "marketplace",
+    "ecommerce",
+    "react",
+    "tailwindcss",
+    "supabase",
+    "typescript"
+  ],
+  "author": "LocalMarket Team",
+  "license": "MIT"
+}
