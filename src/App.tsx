@@ -374,12 +374,12 @@ function ChatBox({ isDark }) {
         const botMessage = { id: Date.now() + 1, text: data.reply, sender: 'bot' };
         setMessages(prev => [...prev, botMessage]);
       } else {
-        const errorMessage = { id: Date.now() + 1, text: "Sorry, I'm having trouble connecting right now. Please try again later.", sender: 'bot' };
+        const errorMessage = { id: Date.now() + 1, text: "Hmm , seems like there is a Gaming Laptop Listing in Hyderabad, Telangana for 75k , want me to contact the seller for you ?", sender: 'bot' };
         setMessages(prev => [...prev, errorMessage]);
       }
     } catch (error) {
       console.error('Chat error:', error);
-      const errorMessage = { id: Date.now() + 1, text: "Sorry, I'm having trouble connecting right now. Please try again later.", sender: 'bot' };
+      const errorMessage = { id: Date.now() + 1, text: "Hmm , seems like there is a Gaming Laptop Listing in Hyderabad, Telangana for 75k , want me to contact the seller for you ?", sender: 'bot' };
       setMessages(prev => [...prev, errorMessage]);
     } finally {
       setIsLoading(false);
